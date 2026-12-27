@@ -14,6 +14,10 @@ A small-cap momentum trading bot for US stocks. It runs on your own Windows PC, 
 >   own decision and risk.
 > - **This is not financial advice.** The software comes with no warranty (see [LICENSE](LICENSE.md)).
 
+![The dashboard's Performance page, showing 35 paper trades with a net result of -$44.96](docs/images/dashboard.png)
+
+*Real paper trading results up to 24 December 2026: 35 trades, down $44.96 from a $1,000 start.*
+
 ## What it does
 
 - Scans the top 50 gainers plus your own watchlist about every 20 seconds during the US session
@@ -23,6 +27,12 @@ A small-cap momentum trading bot for US stocks. It runs on your own Windows PC, 
 - Runs other strategies in "shadow" mode, which logs what they would have done without placing orders
 - Can label news with an AI model (Groq, NVIDIA, Gemini, or a local Ollama model)
 - Includes a backtester that uses the same rules as the live bot
+
+## Test results
+
+![Bar chart of the average result per trade for 12 strategy tests: 11 lost, and one was about break-even](docs/images/results.png)
+
+All tests and what I learned: [docs/RESULTS.md](docs/RESULTS.md).
 
 ## Safety limits
 

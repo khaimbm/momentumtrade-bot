@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+
+# files the bot writes while running (trades, logs, account state)
+*.csv
+*.log
+momentum_state.json
+sceptic_cache.json
+manual_watchlist.txt
+
+# downloads, reports, backups
+bt_cache/
+reports/
+backup/
+*.xlsx
+
+# python / editors
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.claude/

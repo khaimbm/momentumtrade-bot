@@ -1,0 +1,6 @@
+# Only needed if you use pip. The .bat files use uv, which installs these by itself.
+requests
+yfinance
+moomoo-api
+tzdata
+openpyxl
